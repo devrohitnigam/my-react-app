@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 function Home() {
 
   const services = [
@@ -52,13 +54,13 @@ function Home() {
           </p>
 
           <div className="mt-8 flex gap-4">
-            <button className="bg-blue-600 hover:bg-blue-700 px-6 py-3 rounded-xl font-semibold">
+            <Link to="/contact" className="bg-blue-600 hover:bg-blue-700 px-6 py-3 rounded-xl font-semibold">
               Get Started
-            </button>
+            </Link>
 
-            <button className="border border-white hover:bg-white hover:text-black px-6 py-3 rounded-xl font-semibold transition">
+            <Link to="/about" className="border border-white hover:bg-white hover:text-black px-6 py-3 rounded-xl font-semibold transition">
               Learn More
-            </button>
+            </Link>
           </div>
         </div>
       </section>
@@ -136,9 +138,9 @@ function Home() {
             Contact us today and let’s build something amazing together.
           </p>
 
-          <button className="bg-white text-blue-600 px-8 py-4 rounded-2xl font-semibold hover:bg-gray-100 transition">
+          <a href="/contact" className="bg-white text-blue-600 px-8 py-4 rounded-2xl font-semibold hover:bg-gray-100 trasition">
             Contact Now
-          </button>
+          </a>
 
         </div>
       </section>
