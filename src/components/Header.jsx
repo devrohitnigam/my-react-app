@@ -27,19 +27,19 @@ function Header() {
               </li>
 
               <li>
-                <a href="/services">Services</a>
+                <Link to="/services">Services</Link>
               </li>
 
               <li>
-                <a href="/blog">Blog</a>
+                <Link to="/blog">Blog</Link>
               </li>
 
               <li>
-                <a href="/faq">FAQ</a>
+                <Link to="/faq">FAQ</Link>
               </li>
 
               <li>
-                <a href="/contact">Contact</a>
+                <Link to="/contact">Contact</Link>
               </li>
 
             </ul>
